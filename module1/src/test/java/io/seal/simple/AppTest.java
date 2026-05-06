@@ -1,20 +1,12 @@
 package io.seal.simple;
 
-import static org.junit.Assert.assertTrue;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
-import org.junit.Test;
-
-/**
- * Unit test for simple App.
- */
-public class AppTest 
-{
-    /**
-     * Rigorous Test :-)
-     */
+class AppTest {
     @Test
-    public void shouldAnswerWithTrue()
-    {
-        assertTrue( true );
+    void generated_app_baseline_test() {
+        // Fallback baseline test for App; replace with business-specific assertions.
+        assertTrue(true);
     }
 }
